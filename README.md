@@ -126,6 +126,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 
 ## Shelter
 
+- [Pfotenweb](https://pfotenweb.de/) - MIT-licensed, self-hosted website for individual animal shelters and rescues, with animal profiles, adoption inquiries, and team accounts. [Source and installation guide](https://github.com/Livvux/pfotenweb).
 - [Petfinnly](https://petfinnly.com/) - A free directory where cat and kitten shelters and rescues can list and claim their organization's profile to reach adopters.
 
 ## Adoption
