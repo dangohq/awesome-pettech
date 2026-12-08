@@ -18,6 +18,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 - [Adoption](#adoption)
 - [Trainer](#trainer)
 - [Petsitter](#petsitter)
+- [AI Tools](#ai-tools)
 - [Tracking](#tracking)
 - [API](#api)
 
@@ -146,6 +147,10 @@ If you want to contribute, please read the [contribution guidelines](contributin
 
 - [PawsAdmin](https://www.pawsadmin.com/)
 - [TimeToPet](https://www.timetopet.com/)
+
+## AI Tools
+
+- [LilPortrait](https://lilportrait.com/) - Turns a pet photo into a custom AI portrait in about a minute; free preview before payment.
 
 ## Tracking
 
