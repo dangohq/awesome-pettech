@@ -105,6 +105,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 ## Daycare
 
 - [Pawfinity](http://www.pawfinity.com/)
+- [PawPass by Launch Automation](https://launchautomation.ai/experience/pawpass) - Custom daycare and boarding booking app with staff check-in and pet profiles; its public demo uses sample data.
 - [DaySmartPet](https://www.daysmartpet.com/)
 - [Gingr](http://www.petlinx.com/)
 - [PetLinx](http://www.petlinx.com/)
